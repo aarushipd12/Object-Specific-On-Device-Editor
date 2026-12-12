@@ -1,0 +1,22 @@
+# External repository
+MobileSAM/
+
+# Generated models
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local files
+.vscode/
+test_images/
+.env
